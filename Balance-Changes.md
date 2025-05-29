@@ -32,6 +32,7 @@
 - Skills: all skills +1,
 - Defenses: +28 fort, +25 ref, +22 will,
 - Strike: 3d8+15 + 1d6 electricity,
+- Added Dirty Trick
 
 **Kun**
 - IWR: resistance cold 13, weakness holy 13,
@@ -48,7 +49,8 @@
 - Strikes:
   - Fist: to-hit from +26 to +27, damage from 3d8+10 to 3d10+16,
   - Sword: to-hit from +24 to +25, damage from 2d8+10 + 1d6 to 3d8+14 + 1d6,
-- Divine Smite: change persistent good to persistent spirit,
+- Divine Smite: change persistent good to persistent spirit
+- Added Extending Rune to hand wraps and the ability to use it on Retributive Strike
 
 **Ji-Yook**
 *Building using skirmisher + rogue preset,*
@@ -59,6 +61,7 @@
   - Dart: damage from 2d4+6 to 3d6+11,
   - Foxfire: damage from 3d4 to 4d8,
 - Pinning Shot: increase escape DC to 30, allow escape crit success to count as two successes,
+- Added Debillitating Strike, Skirmish Strike, Nimble Dodge, Nimble Roll, and Nimble Strike
 
 **Takatorra**
 *Building like a fighter,*
@@ -69,6 +72,7 @@
   - Blade: to-hit from +26 to +27, damage from 3d6+13 to 3d10+16,
   - Beak: to-hit from +24 to +25, damage from 1d6+13 to 3d6+11,
   - Longbow: damage from 2d8+8 + 1d6 to 3d8+14,
+- Added Disarming Stance & Disarming Twist
 
 **Yabin the Just**
 *Building like a sorcerer,*
@@ -79,3 +83,4 @@
 - Spells: DC from 32 to 37, attack bonus from +24 to +29
   - Spell list from FotRP Expanded,
 - Quickened Casting: the base feat has a 1/day limit, but Yabin's doesn't. Maybe set that limit? Otherwise dude could just do three spells/turn.
+- Added Steady Spellcasting
